@@ -1,0 +1,164 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  outline: 0;
+  transition: all 0.5s ease;
+}
+
+body {
+  font-family: sans-serif;
+  background-image: linear-gradient(
+    to bottom right,
+    rgb(141, 158, 122),
+    rgb(223, 223, 217)
+  );
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: grid;
+  place-items: center;
+}
+
+.calculator {
+  position: relative;
+  height: auto;
+  width: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 30px #00000033;
+  background-color: #fdfdfb;
+}
+
+.theme-toggler {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.theme-toggler.active {
+  color: #37423d;
+}
+
+.theme-toggler::before {
+  content: "";
+  height: 30px;
+  width: 30px;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.toggler-icon::before {
+  content: "☀️";
+  font-size: 20px;
+}
+
+.theme-toggler.active .toggler-icon::before {
+  content: "🌙";
+  font-size: 20px;
+}
+
+#display {
+  margin: 0 10px;
+  height: 150px;
+  width: auto;
+  max-width: 270px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  font-size: 30px;
+  margin-bottom: 20px;
+  overflow-x: scroll;
+}
+
+#display::-webkit-scrollbar {
+  display: block;
+  height: 3px;
+}
+
+button {
+  height: 60px;
+  width: 60px;
+  border: 0;
+  border-radius: 30px;
+  margin: 5px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+button#equal {
+  height: 130px;
+}
+
+.calculator {
+  background-color: #fdfdfb;
+}
+
+.calculator #display {
+  color: #37423d;
+}
+
+.calculator button#clear {
+  background-color: #f7d9d7;
+  color: #b23a48;
+}
+
+.calculator button.btn-number {
+  background-color: #e1ece4;
+  color: #1e2b23;
+}
+
+.calculator button.btn-operator {
+  background-color: #f0e1d2;
+  color: #b26e4b;
+}
+
+.calculator button.btn-equal {
+  background-color: #c7dbc5;
+  color: #1e2b23;
+}
+
+.calculator.dark {
+  background-color: #1c2620;
+}
+
+.calculator.dark #display {
+  color: #f1f6f2;
+}
+
+.calculator.dark button#clear {
+  background-color: #3b2d2d;
+  color: #e57373;
+}
+
+.calculator.dark button.btn-number {
+  background-color: #2e3c35;
+  color: #e8efe9;
+}
+
+.calculator.dark button.btn-operator {
+  background-color: #3d2e28;
+  color: #f5a97f;
+}
+
+.calculator.dark button.btn-equal {
+  background-color: #2f4534;
+  color: #ffffff;
+}
